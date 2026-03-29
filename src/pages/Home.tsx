@@ -68,10 +68,10 @@ const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.2 }}
-            className="font-display text-4xl md:text-7xl lg:text-8xl font-light text-brand-bonewhite leading-tight mb-8 drop-shadow-[0_4px_8px_rgba(0,0,0,0.9)]"
+            className="font-display text-4xl md:text-7xl lg:text-6xl font-light text-brand-bonewhite leading-tight mb-8 drop-shadow-[0_4px_8px_rgba(0,0,0,0.9)]"
           >
             Architectural Outdoor Living Built for Ontario’s Climate. <br className="hidden md:block" />
-            <span className="text-brand-gold italic font-normal">12-16" Engineered Bases & A 10-Year Warranty.</span>
+            <span className="text-brand-gold italic font-normal lg:text-[72px] lg:leading-tight">12-16" Engineered Bases & A 10-Year Warranty.</span>
           </motion.h1>
 
           <motion.p
@@ -89,13 +89,10 @@ const Hero = () => {
                 Start Your Project →
               </Link>
               <span className="font-sans text-[11px] text-brand-muted italic font-light text-center sm:text-left">
-                $2,000 design fee — credited in full when you build with us.
+                $200 design consultation — applied in full toward your project.
               </span>
             </div>
-            <Link to="/book-call" className="group flex items-center gap-4 text-brand-bonewhite font-sans text-[11px] uppercase tracking-[0.25em] hover:text-brand-gold transition-colors">
-              Request a Discovery Call
-              <ArrowRight size={16} strokeWidth={1.5} className="transition-transform group-hover:translate-x-2" />
-            </Link>
+            
           </div>
         </div>
 
@@ -434,7 +431,7 @@ const FinalCTA = () => {
         <div className="flex flex-col items-center gap-12 mb-16">
           <div className="h-px w-20 bg-brand-gold/30" />
           <span className="font-sans text-[13px] md:text-[15px] text-brand-gold font-normal tracking-[0.1em] uppercase">
-            $2,000 design fee · Credited in full toward your project
+            $200 design consultation · Credited in full toward your project
           </span>
           <div className="h-px w-20 bg-brand-gold/30" />
         </div>
@@ -601,8 +598,8 @@ export default function Home() {
               a: "Yes — every project comes with our 10-Year Structural Warranty. If your stones shift or settle, we come back and make it right. No questions asked."
             },
             {
-              q: "How does the $2,000 Design Package credit work?",
-              a: "You pay $2,000 for a complete design package — professional site plan, material selections, and photorealistic 3D renderings of your finished space. When you build with us, that $2,000 comes off your project total. You pay it once, not twice."
+              q: "How does the $200 design consultation credit work?",
+              a: "You pay $200 for a complete design consultation — professional site plan, material selections, and photorealistic 3D renderings of your finished space. When you build with us, that $200 comes off your project total. You pay it once, not twice."
             }
           ].map((faq, idx) => (
             <div key={idx} className="bg-brand-surface p-10 border border-brand-dim/10 rounded-[2px] hover:border-brand-gold/20 transition-colors">

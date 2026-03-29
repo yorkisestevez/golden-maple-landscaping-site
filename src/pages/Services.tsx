@@ -116,9 +116,9 @@ export default function Services() {
 
         <div className="bg-brand-surface p-12 md:p-20 rounded-[2px] border border-brand-dim/10 text-center mb-40 shadow-2xl relative overflow-hidden">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-px bg-brand-gold/30" />
-          <h2 className="font-display text-3xl md:text-5xl font-light text-brand-bonewhite mb-8">Every project starts with a <span className="text-brand-gold italic">Design Package.</span></h2>
+          <h2 className="font-display text-3xl md:text-5xl font-light text-brand-bonewhite mb-8">Every project starts with a <span className="text-brand-gold italic">Design Consultation.</span></h2>
           <p className="font-sans text-lg text-brand-muted max-w-2xl mx-auto mb-12 font-light">
-            $2,000 design fee · 100% credited toward your overall project cost.
+            $200 design consultation · 100% credited toward your overall project cost.
           </p>
           <Link to="/contact" className="btn-primary px-16">Book Your Design Consultation</Link>
           <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-40 h-px bg-brand-gold/30" />

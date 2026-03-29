@@ -280,9 +280,9 @@ const BuyersGuide = () => {
                 Ready to Move Forward?
               </div>
               <div>
-                <h4 className="font-display text-3xl text-brand-bonewhite mb-2 font-light">Book a <span className="italic">Design Package</span></h4>
+                <h4 className="font-display text-3xl text-brand-bonewhite mb-2 font-light">Book a <span className="italic">Design Consultation</span></h4>
                 <p className="font-sans text-brand-bonewhite/80 text-sm font-light">
-                  On-site consultation with your designer. Full <span className="text-brand-bonewhite font-normal underline decoration-brand-gold decoration-1 underline-offset-[6px]">$2,000 credited toward your build</span> when you proceed.
+                  On-site consultation with your designer. Full <span className="text-brand-bonewhite font-normal underline decoration-brand-gold decoration-1 underline-offset-[6px]">$200 credited toward your build</span> when you proceed.
                 </p>
               </div>
             </div>

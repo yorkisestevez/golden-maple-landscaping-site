@@ -7,8 +7,8 @@ export default function Contact() {
   return (
     <div className="bg-brand-nearblack min-h-screen">
       <SEO 
-        title="Contact Golden Maple Landscaping | Design Package Barrie ON | Golden Maple"
-        description="Contact Golden Maple Landscaping to book your professional Design Package for interlocking stone, retaining walls, and landscape design in Barrie, Simcoe County, and Cottage Country."
+        title="Contact Golden Maple Landscaping | Design Consultation Barrie ON | Golden Maple"
+        description="Contact Golden Maple Landscaping to book your professional Design Consultation for interlocking stone, retaining walls, and landscape design in Barrie, Simcoe County, and Cottage Country."
       />
       
       <section className="section-padding pt-48">
@@ -22,7 +22,7 @@ export default function Contact() {
               <span className="italic text-brand-gold">Design Journey.</span>
             </h1>
             <p className="font-sans text-lg text-brand-muted leading-relaxed font-light">
-              Ready to transform your outdoor living space? Contact Golden Maple Landscaping today to book a professional Design Package. We serve Barrie, Simcoe County, and surrounding Cottage Country communities where project scope aligns with our expertise.
+              Ready to transform your outdoor living space? Contact Golden Maple Landscaping today to book a professional Design Consultation. We serve Barrie, Simcoe County, and surrounding Cottage Country communities where project scope aligns with our expertise.
             </p>
           </div>
 
@@ -34,11 +34,11 @@ export default function Contact() {
               transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
             >
               <div className="bg-brand-surface p-12 rounded-[2px] border border-brand-dim/10 shadow-2xl">
-                <h2 className="font-display text-3xl font-light text-brand-bonewhite mb-8 leading-tight">Request a Design Package</h2>
+                <h2 className="font-display text-3xl font-light text-brand-bonewhite mb-8 leading-tight">Request a Design Consultation</h2>
                 
                 <div className="mb-12 p-6 bg-brand-nearblack/50 border-l-2 border-brand-gold">
                   <p className="font-sans text-[13px] text-brand-muted leading-relaxed font-light">
-                    Our Signature Design Package is a <span className="text-brand-gold font-normal">$2,000 investment</span> that ensures architectural precision for your property. This fee is <span className="text-brand-bonewhite font-normal">100% credited toward your project cost</span> if you choose us for the build.
+                    Our design consultation is a <span className="text-brand-gold font-normal">$200 investment</span> that ensures architectural precision for your property. This consultation is <span className="text-brand-bonewhite font-normal">100% credited toward your project cost</span> if you choose us for the build.
                   </p>
                 </div>
 
@@ -99,7 +99,7 @@ export default function Contact() {
                       placeholder="Tell us about your project goals and timeline..."
                     />
                   </div>
-                  <button type="submit" className="btn-primary w-full py-6 mt-8">Request My Design Package</button>
+                  <button type="submit" className="btn-primary w-full py-6 mt-8">Request My Design Consultation</button>
                 </form>
               </div>
             </motion.div>

@@ -25,13 +25,13 @@ export default function Process() {
               <span className="italic text-brand-gold">not just a project.</span>
             </h2>
             <p className="font-sans font-light text-base md:text-lg text-brand-muted leading-relaxed mb-10 md:mb-14">
-              Premium spaces require meticulous planning. Our Signature Design Package is the crucial first step to ensuring your vision is executed flawlessly. This comprehensive process filters out guesswork and establishes a foundation of trust and precision.
+              Premium spaces require meticulous planning. Our design consultation is the crucial first step to ensuring your vision is executed flawlessly. This comprehensive process filters out guesswork and establishes a foundation of trust and precision.
             </p>
 
             <div className="mb-12 p-8 bg-brand-surface border border-brand-gold/20 rounded-[2px]">
               <h4 className="font-display text-xl text-brand-gold mb-4">The Investment</h4>
               <p className="font-sans text-sm text-brand-muted leading-relaxed font-light">
-                Our professional Design Package requires a <span className="text-brand-bonewhite font-normal">$2,000 design fee</span>. This ensures we can dedicate the architectural expertise your property deserves. To show our commitment to your project, <span className="text-brand-bonewhite font-normal">100% of this fee is credited toward your overall project cost</span> when you choose us for the build.
+                Our design consultation requires a <span className="text-brand-bonewhite font-normal">$200 investment</span>. This ensures we can dedicate the architectural expertise your property deserves. To show our commitment to your project, <span className="text-brand-bonewhite font-normal">100% of this consultation is credited toward your overall project cost</span> when you choose us for the build.
               </p>
             </div>
             
@@ -55,7 +55,7 @@ export default function Process() {
 
             <div className="mt-16 md:mt-20">
               <Link to="/contact" className="btn-primary w-full md:w-auto py-5 md:py-4 text-center inline-block">
-                Secure Your Design Package
+                Secure Your Design Consultation
               </Link>
             </div>
           </motion.div>

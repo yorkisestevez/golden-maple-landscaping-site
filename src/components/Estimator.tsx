@@ -561,10 +561,10 @@ export default function Estimator() {
                   These are ballpark estimates. Every property is different.
                 </p>
                 <p className="font-sans text-[14px] font-light text-brand-muted mb-8 leading-[1.8]">
-                  A Design Package gives you exact numbers — materials, timeline, and scope — before any work begins. The <span className="text-brand-gold font-normal">$2,000 design fee</span> is 100% credited toward your build.
+                  A Design Consultation gives you exact numbers — materials, timeline, and scope — before any work begins. The <span className="text-brand-gold font-normal">$200 design consultation</span> is 100% credited toward your build.
                 </p>
                 <div className="flex flex-col items-center justify-center gap-6">
-                  <a href="#process" className="btn-primary w-full md:w-auto py-5 px-12 text-[11px]">Book Your Design Package →</a>
+                  <a href="#process" className="btn-primary w-full md:w-auto py-5 px-12 text-[11px]">Book Your Design Consultation →</a>
                   <a href="tel:7055003581" className="font-sans text-[12px] text-brand-gold hover:text-brand-gold/80 transition-colors flex items-center gap-2">
                     <Phone size={14} />
                     <span>Speak with a Designer: 705-500-3581</span>
@@ -577,7 +577,7 @@ export default function Estimator() {
               </div>
 
               <p className="mt-12 font-sans text-[11px] font-light text-brand-dim text-center max-w-3xl mx-auto leading-[1.6]">
-                Estimates are based on typical project parameters for Simcoe County and are intended as general guidance only. Final pricing depends on site conditions, material availability, and project scope. Book a Design Package for an accurate quote.
+                Estimates are based on typical project parameters for Simcoe County and are intended as general guidance only. Final pricing depends on site conditions, material availability, and project scope. Book a Design Consultation for an accurate quote.
               </p>
             </motion.div>
           )}

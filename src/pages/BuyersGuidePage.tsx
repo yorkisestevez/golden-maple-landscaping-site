@@ -41,7 +41,7 @@ export default function BuyersGuidePage() {
 
         <div className="bg-brand-deeper p-12 rounded-[2px] border border-brand-gold/10">
           <h3 className="font-display text-3xl text-brand-bone mb-4">Prefer a guided walkthrough?</h3>
-          <p className="text-brand-muted mb-6">Book a design consultation and get a personalized version of the buyer's guide tailored to your property — $2,000 credited toward your build.</p>
+          <p className="text-brand-muted mb-6">Book a design consultation and get a personalized version of the buyer's guide tailored to your property — $200 credited toward your build.</p>
           <Link to="/contact" className="btn-primary px-10 py-4">Book a Consultation</Link>
         </div>
       </div>
