@@ -14,7 +14,7 @@ const FAQ = [
   },
   {
     q: "Do you charge for landscape designs?",
-    a: "Yes, our professional Design Package is a $2,000 investment. This ensures we can dedicate the necessary time to create a high-end, architectural plan for your property. To provide maximum value, 100% of this fee is credited toward your overall project cost when you choose Golden Maple for the construction."
+    a: "Yes, our professional design consultation is a $200 investment. This ensures we can dedicate the necessary time to create a high-end, architectural plan for your property. To provide maximum value, 100% of this consultation is credited toward your overall project cost when you choose Golden Maple for the construction."
   },
   {
     q: "What if I only want the design and not the construction?",
@@ -60,7 +60,7 @@ export default function LandscapeDesign() {
                 <div className="flex flex-col gap-4 w-full sm:w-auto">
                   <Link to="/contact" className="btn-primary">Book Your Design Consultation</Link>
                   <span className="font-sans text-[11px] text-brand-muted italic font-light text-center sm:text-left">
-                    $2,000 design fee · credited 100% to your build.
+                    $200 design consultation · credited 100% to your build.
                   </span>
                 </div>
                 <Link to="/portfolio" className="flex items-center gap-4 text-brand-bonewhite font-sans text-[11px] uppercase tracking-[0.25em] hover:text-brand-gold transition-colors">
