@@ -103,7 +103,7 @@ export default function ServiceAreas() {
             className="relative h-[400px] md:h-[600px] rounded-[2px] overflow-hidden"
           >
             <img
-              src="/images/projects/orillia-walkway.png"
+              src="/images/projects_optimized/orillia-walkway.webp"
               alt="Landscaping Service Areas in Simcoe County"
               className="w-full h-full object-cover grayscale-[20%] contrast-[110%]"
               referrerPolicy="no-referrer"

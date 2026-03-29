@@ -77,7 +77,7 @@ export default function LandscapeDesign() {
               className="relative aspect-[4/5] rounded-[2px] overflow-hidden shadow-2xl border border-brand-dim/10"
             >
               <img
-                src="/images/projects/rendering1.jpg"
+                src="/images/projects_optimized/rendering1.webp"
                 alt="Landscape Design Rendering Barrie"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

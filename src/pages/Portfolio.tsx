@@ -9,84 +9,84 @@ const PROJECTS = [
     title: "The Shanty Bay Estate",
     category: "Full Transformation",
     desc: "A sprawling lakeside estate transformation featuring multi-level porcelain terraces and custom structural walls.",
-    img: "/images/projects/best.JPEG"
+    img: "/images/projects_optimized/best.webp"
   },
   {
     id: 2,
     title: "Midhurst Modern Pergola",
     category: "Hardscape Design",
     desc: "Clean geometric lines meet functional luxury with this integrated patio and custom pergola system.",
-    img: "/images/projects/patio-pergola.png"
+    img: "/images/projects_optimized/patio-pergola.webp"
   },
   {
     id: 3,
     title: "Innisfil Lakeside Retreat",
     category: "Outdoor Living",
     desc: "A year-round outdoor sanctuary featuring a covered patio and integrated outdoor kitchen foundations.",
-    img: "/images/projects/covered patio.JPG"
+    img: "/images/projects_optimized/covered patio.webp"
   },
   {
     id: 4,
     title: "Barrie Heights Structural",
     category: "Retaining Walls",
     desc: "Precision-engineered retaining walls that reclaimed massive elevation changes for functional garden space.",
-    img: "/images/projects/garden-wall.JPEG"
+    img: "/images/projects_optimized/garden-wall.webp"
   },
   {
     id: 5,
     title: "Orillia Premium Walkway",
     category: "Interlocking Stone",
     desc: "Curated interlocking stone walkway that brings architectural curb appeal to a modern Orillia residence.",
-    img: "/images/projects/orillia-walkway.png"
+    img: "/images/projects_optimized/orillia-walkway.webp"
   },
   {
     id: 6,
     title: "Simcoe County Driveway",
     category: "Interlocking Stone",
     desc: "Heavy-duty driveway installation engineered with our 16\" base standard for lifetime durability.",
-    img: "/images/projects/paver-driveway.JPG"
+    img: "/images/projects_optimized/paver-driveway.webp"
   },
   {
     id: 7,
     title: "Silver Maple Radiance",
     category: "Composite Decking",
     desc: "A premium TimberTech deck installation featuring the Silver Maple Radiance Rail system for modern lakeside aesthetics.",
-    img: "/images/projects/Silver Maple Radiance Rail 0101.jpg"
+    img: "/images/projects_optimized/Silver Maple Radiance Rail 0101.webp"
   },
   {
     id: 8,
     title: "Luxury Outdoor Kitchen",
     category: "Outdoor Living",
     desc: "Custom outdoor kitchen build in Midhurst, featuring high-end grilling stations and built-in refrigeration.",
-    img: "/images/projects/luxury outdoor kitchen.jpeg"
+    img: "/images/projects_optimized/luxury outdoor kitchen.webp"
   },
   {
     id: 9,
     title: "Cousy Fire Feature",
     category: "Hardscape Design",
     desc: "A custom-built fire pit area designed for intimate gatherings and evening ambiance in Shanty Bay.",
-    img: "/images/projects/cousy fire feature.jpeg"
+    img: "/images/projects_optimized/cousy fire feature.webp"
   },
   {
     id: 10,
     title: "Front Entrance Grandeur",
     category: "Interlocking Stone",
     desc: "An architectural front entrance design that combines natural stone textures with modern paving patterns.",
-    img: "/images/projects/Front-entrance-idea-pavers.JPG"
+    img: "/images/projects_optimized/Front-entrance-idea-pavers.webp"
   },
   {
     id: 11,
     title: "Lakeside Pool Decking",
     category: "Hardscape Design",
     desc: "Precision-cut pool surround featuring non-slip textures and seamless transitions to the natural landscape.",
-    img: "/images/projects/pool-deck-ideas.JPEG"
+    img: "/images/projects_optimized/pool-deck-ideas.webp"
   },
   {
     id: 12,
     title: "Architectural Visuals",
     category: "Landscape Design",
     desc: "High-fidelity 3D renderings that bring our clients' visions to life before breaking ground on their dream project.",
-    img: "/images/projects/rendering1.jpg"
+    img: "/images/projects_optimized/rendering1.webp"
   }
 ];
 

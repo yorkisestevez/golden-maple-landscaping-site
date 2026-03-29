@@ -9,7 +9,7 @@ const SERVICE_CARDS = [
     title: 'Interlocking Stone & Patios',
     desc: 'Premium interlocking stone installation for patios, driveways, and walkways in Barrie, ON.',
     icon: Grid,
-    img: '/images/projects/paver-driveway.JPG',
+    img: '/images/projects_optimized/paver-driveway.webp',
     link: '/services/interlocking-barrie'
   },
   {
@@ -17,7 +17,7 @@ const SERVICE_CARDS = [
     title: 'Retaining Walls',
     desc: 'Engineered retaining wall solutions for structural integrity and aesthetic appeal.',
     icon: AlignJustify,
-    img: '/images/projects/patio-retaining-wall-steps.jpg',
+    img: '/images/projects_optimized/patio-retaining-wall-steps.webp',
     link: '/services/retaining-walls-barrie'
   },
   {
@@ -25,7 +25,7 @@ const SERVICE_CARDS = [
     title: 'Landscape Design',
     desc: '3D conceptual design and architectural planning for your complete backyard renovation.',
     icon: Map,
-    img: '/images/projects/rendering1.jpg',
+    img: '/images/projects_optimized/rendering1.webp',
     link: '/services/landscape-design-barrie'
   },
   {
@@ -33,7 +33,7 @@ const SERVICE_CARDS = [
     title: 'Composite Decking',
     desc: 'Certified TimberTech Pros specializing in high-end, low-maintenance outdoor living spaces.',
     icon: Layers,
-    img: '/images/projects/luxury decking.jpg',
+    img: '/images/projects_optimized/luxury decking.webp',
     link: '/services/composite-decking-barrie'
   },
   {
@@ -41,7 +41,7 @@ const SERVICE_CARDS = [
     title: 'Outdoor Kitchens',
     desc: 'Custom-built culinary spaces for the ultimate outdoor entertaining experience.',
     icon: ChefHat,
-    img: '/images/projects/luxury outdoor kitchen.jpeg',
+    img: '/images/projects_optimized/luxury outdoor kitchen.webp',
     link: '/contact'
   },
   {
@@ -49,7 +49,7 @@ const SERVICE_CARDS = [
     title: 'Fire Features',
     desc: 'Custom fire pits and outdoor fireplaces to extend your living space into the evening.',
     icon: Flame,
-    img: '/images/projects/cousy fire feature.jpeg',
+    img: '/images/projects_optimized/cousy fire feature.webp',
     link: '/contact'
   },
   {
@@ -57,7 +57,7 @@ const SERVICE_CARDS = [
     title: 'Landscape Lighting',
     desc: 'Professional In-Lite lighting systems to illuminate and secure your property.',
     icon: Lightbulb,
-    img: '/images/projects/Outdoor living life.jpeg',
+    img: '/images/projects_optimized/Outdoor living life.webp',
     link: '/contact'
   }
 ];

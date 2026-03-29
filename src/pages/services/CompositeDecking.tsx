@@ -68,7 +68,7 @@ export default function CompositeDecking() {
               className="relative aspect-[4/5] rounded-[2px] overflow-hidden shadow-2xl border border-brand-dim/10"
             >
               <img
-                src="/images/projects/TimberTech Dark Cocoa PrimeCollection Composite Decking Beauty1.jpg"
+                src="/images/projects_optimized/TimberTech Dark Cocoa PrimeCollection Composite Decking Beauty1.webp"
                 alt="Luxury Composite Decking in Barrie ON"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

@@ -68,7 +68,7 @@ export default function RetainingWalls() {
               className="relative aspect-[4/5] rounded-[2px] overflow-hidden shadow-2xl border border-brand-dim/10"
             >
               <img
-                src="/images/projects/garden-wall.JPEG"
+                src="/images/projects_optimized/garden-wall.webp"
                 alt="Retaining Wall Construction in Barrie ON"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"

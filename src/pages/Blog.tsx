@@ -11,7 +11,7 @@ const POSTS = [
     date: "March 21, 2024",
     author: "Yorkis Estevez",
     category: "Engineering",
-    img: "/images/projects/paver-driveway.JPG"
+    img: "/images/projects_optimized/paver-driveway.webp"
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const POSTS = [
     date: "March 21, 2024",
     author: "Yorkis Estevez",
     category: "Materials",
-    img: "/images/projects/composite deck.jpeg"
+    img: "/images/projects_optimized/composite deck.webp"
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const POSTS = [
     date: "March 20, 2024",
     author: "Yorkis Estevez",
     category: "Trust",
-    img: "/images/projects/Yorkis Estevez.png"
+    img: "/images/projects_optimized/Yorkis Estevez.webp"
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const POSTS = [
     date: "March 20, 2024",
     author: "Yorkis Estevez",
     category: "Materials",
-    img: "/images/projects/Permacon-approved.jpeg"
+    img: "/images/projects_optimized/Permacon-approved.webp"
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const POSTS = [
     date: "March 15, 2024",
     author: "Yorkis Estevez",
     category: "Engineering",
-    img: "/images/projects/orillia-walkway.png"
+    img: "/images/projects_optimized/orillia-walkway.webp"
   },
   {
     id: 6,
@@ -56,7 +56,7 @@ const POSTS = [
     date: "March 5, 2024",
     author: "Yorkis Estevez",
     category: "Design",
-    img: "/images/projects/rendering1.jpg"
+    img: "/images/projects_optimized/rendering1.webp"
   }
 ];
 

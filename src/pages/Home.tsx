@@ -13,8 +13,8 @@ function cn(...inputs: ClassValue[]) {
 }
 
 const HERO_IMAGES = [
-  "/images/projects/best.JPEG",
-  "/images/projects/luxury decking.jpg"
+  "/images/projects_optimized/best.webp",
+  "/images/projects_optimized/luxury decking.webp"
 ];
 
 const Hero = () => {
@@ -145,43 +145,43 @@ const ServicesGrid = () => {
     {
       title: "Interlocking Stone & Patios",
       desc: "Patios, driveways, and walkways built on a base so deep they don't move. Period.",
-      img: "/images/projects/paver-driveway.JPG",
+      img: "/images/projects_optimized/paver-driveway.webp",
       link: "/services/interlocking-barrie"
     },
     {
       title: "Retaining Walls",
       desc: "Walls that hold back the earth and hold up over time. Engineered for Simcoe County soil.",
-      img: "/images/projects/patio-retaining-wall-steps.jpg",
+      img: "/images/projects_optimized/patio-retaining-wall-steps.webp",
       link: "/services/retaining-walls-barrie"
     },
     {
       title: "Landscape Design",
       desc: "See your finished backyard before a single stone is laid. Full 3D design included.",
-      img: "/images/projects/rendering1.jpg",
+      img: "/images/projects_optimized/rendering1.webp",
       link: "/services/landscape-design-barrie"
     },
     {
       title: "Composite Decking",
       desc: "TimberTech AZEK decking — no staining, no rotting, no splinters. Just step outside and enjoy it.",
-      img: "/images/projects/luxury decking.jpg",
+      img: "/images/projects_optimized/luxury decking.webp",
       link: "/services/composite-decking-barrie"
     },
     {
       title: "Outdoor Kitchens",
       desc: "Cook, host, and live outside from May through October. Custom-built to your exact specs.",
-      img: "/images/projects/luxury outdoor kitchen.jpeg",
+      img: "/images/projects_optimized/luxury outdoor kitchen.webp",
       link: "/contact"
     },
     {
       title: "Fire Features",
       desc: "The part of your backyard everyone gathers around. Custom fire pits and fireplaces.",
-      img: "/images/projects/cousy fire feature.jpeg",
+      img: "/images/projects_optimized/cousy fire feature.webp",
       link: "/contact"
     },
     {
       title: "Landscape Lighting",
       desc: "Your property looks incredible at 9pm — not just 2pm. Professional LED lighting systems.",
-      img: "/images/projects/Outdoor living life.jpeg",
+      img: "/images/projects_optimized/Outdoor living life.webp",
       link: "/contact"
     }
   ];
@@ -298,7 +298,7 @@ const WhyGoldenMaple = () => {
           <div className="relative">
             <div className="aspect-[4/5] rounded-[2px] overflow-hidden shadow-2xl border border-brand-dim/10">
               <img 
-                src="/images/projects/Luxury Outdoor.jpeg" 
+                src="/images/projects_optimized/Luxury Outdoor.webp" 
                 alt="Engineering Standards" 
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -329,8 +329,8 @@ const BeforeAfterSection = () => {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           <BeforeAfterSlider 
-            beforeImage="/images/projects/WhatsApp Image 2026-03-20 at 8.12.26 PM.jpeg"
-            afterImage="/images/projects/IMG_4826.jpg"
+            beforeImage="/images/projects_optimized/WhatsApp Image 2026-03-20 at 8.12.26 PM.webp"
+            afterImage="/images/projects_optimized/IMG_4826.webp"
           />
           <div className="flex flex-col justify-center space-y-10">
             <h3 className="font-display text-3xl md:text-4xl font-light text-brand-bonewhite leading-tight">Same Property. Completely Different Life.</h3>
@@ -414,7 +414,7 @@ const FinalCTA = () => {
     <section className="section-padding bg-brand-nearblack relative overflow-hidden">
       <div className="absolute inset-0 opacity-40">
           <img 
-            src="/images/projects/best.JPEG"
+            src="/images/projects_optimized/best.webp"
             alt="Golden Maple Landscaping Hero"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"

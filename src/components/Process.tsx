@@ -68,7 +68,7 @@ export default function Process() {
             className="relative h-[450px] md:h-[750px] rounded-[2px] overflow-hidden border border-brand-dim/10"
           >
             <img
-              src="/images/projects/Golden Maple deck and walkway.jpg"
+              src="/images/projects_optimized/Golden Maple deck and walkway.webp"
               alt="Architectural Planning in Barrie ON"
               className="w-full h-full object-cover grayscale opacity-80"
               referrerPolicy="no-referrer"

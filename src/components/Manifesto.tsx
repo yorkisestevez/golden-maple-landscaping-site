@@ -16,7 +16,7 @@ export default function Manifesto() {
           >
             <div className="aspect-[4/5] md:aspect-[3/4] rounded-[2px] overflow-hidden relative z-10 border border-brand-dim/10">
               <img
-                src="/images/projects/best.JPEG"
+                src="/images/projects_optimized/best.webp"
                 alt="Yorkis Estevez - Founder of Golden Maple Landscaping"
                 className="w-full h-full object-cover grayscale contrast-[110%] opacity-80"
                 referrerPolicy="no-referrer"
