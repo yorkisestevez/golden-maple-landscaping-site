@@ -20,7 +20,7 @@ const POSTS = [
     date: "March 21, 2024",
     author: "Yorkis Estevez",
     category: "Materials",
-    img: "/images/projects_optimized/composite deck.webp"
+    img: "/images/projects_optimized/luxury decking.webp"
   },
   {
     id: 3,
@@ -29,7 +29,7 @@ const POSTS = [
     date: "March 20, 2024",
     author: "Yorkis Estevez",
     category: "Trust",
-    img: "/images/projects_optimized/Yorkis Estevez.webp"
+    img: "/images/projects_optimized/midhurst-landscaping-ontario.webp"
   },
   {
     id: 4,
@@ -38,7 +38,7 @@ const POSTS = [
     date: "March 20, 2024",
     author: "Yorkis Estevez",
     category: "Materials",
-    img: "/images/projects_optimized/Permacon-approved.webp"
+    img: "/images/projects_optimized/patio-retaining-wall-steps.webp"
   },
   {
     id: 5,
